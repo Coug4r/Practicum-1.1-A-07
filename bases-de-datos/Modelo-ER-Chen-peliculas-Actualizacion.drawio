@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Modelo E-R conceptual (Chen)" id="chen-peliculas">
-    <mxGraphModel dx="3121" dy="1994" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="488" dy="312" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -64,10 +64,10 @@
         <mxCell id="n49" edge="1" parent="1" source="n11" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;" target="n48" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="n52" edge="1" parent="1" source="n11" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n50" value="(0,N)">
+        <mxCell id="n52" edge="1" parent="1" source="n11" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n50" value="(1,N)">
           <mxGeometry relative="1" x="0.7" as="geometry" />
         </mxCell>
-        <mxCell id="n53" edge="1" parent="1" source="n51" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n50" value="(0,N)">
+        <mxCell id="n53" edge="1" parent="1" source="n51" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n50" value="(1,N)">
           <mxGeometry relative="1" x="-0.55" as="geometry" />
         </mxCell>
         <mxCell id="n55" edge="1" parent="1" source="n50" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;" target="n54" value="">
@@ -100,10 +100,12 @@
         <mxCell id="n73" edge="1" parent="1" source="n51" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;" target="n72" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="n76" edge="1" parent="1" source="n11" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n74" value="(0,N)">
-          <mxGeometry relative="1" x="0.6" as="geometry" />
+        <mxCell id="n76" edge="1" parent="1" source="n11" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n74" value="(1,N)">
+          <mxGeometry relative="1" x="0.6012" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="n77" edge="1" parent="1" source="n75" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n74" value="(0,N)">
+        <mxCell id="n77" edge="1" parent="1" source="n75" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n74" value="(1,N)">
           <mxGeometry relative="1" x="-0.58" as="geometry" />
         </mxCell>
         <mxCell id="n79" edge="1" parent="1" source="n75" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;" target="n78" value="">
@@ -112,10 +114,10 @@
         <mxCell id="n81" edge="1" parent="1" source="n75" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;" target="n80" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="n84" edge="1" parent="1" source="n11" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n82" value="(0,N)">
+        <mxCell id="n84" edge="1" parent="1" source="n11" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n82" value="(1,N)">
           <mxGeometry relative="1" x="0.6" as="geometry" />
         </mxCell>
-        <mxCell id="n85" edge="1" parent="1" source="n83" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n82" value="(0,N)">
+        <mxCell id="n85" edge="1" parent="1" source="n83" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n82" value="(1,N)">
           <mxGeometry relative="1" x="-0.58" as="geometry" />
         </mxCell>
         <mxCell id="n87" edge="1" parent="1" source="n83" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;" target="n86" value="">
@@ -136,8 +138,10 @@
         <mxCell id="n97" edge="1" parent="1" source="n91" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;" target="n96" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="n100" edge="1" parent="1" source="n11" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n98" value="(0,1)">
-          <mxGeometry relative="1" x="0.6" as="geometry" />
+        <mxCell id="n100" edge="1" parent="1" source="n11" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n98" value="(1&lt;span style=&quot;background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(rgb(192, 0, 0), rgb(255, 167, 167));&quot;&gt;,N)&lt;/span&gt;">
+          <mxGeometry relative="1" x="0.5992" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="n101" edge="1" parent="1" source="n99" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n98" value="(0,N)">
           <mxGeometry relative="1" x="-0.58" as="geometry" />
@@ -169,7 +173,7 @@
         <mxCell id="n120" edge="1" parent="1" source="n11" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n118" value="(1,N)">
           <mxGeometry relative="1" x="0.6" as="geometry" />
         </mxCell>
-        <mxCell id="n121" edge="1" parent="1" source="n119" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n118" value="(0,N)">
+        <mxCell id="n121" edge="1" parent="1" source="n119" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;fontSize=12;fontStyle=1;fontColor=#C00000;" target="n118" value="(1,N)">
           <mxGeometry relative="1" x="-0.58" as="geometry" />
         </mxCell>
         <mxCell id="n123" edge="1" parent="1" source="n119" style="endArrow=none;html=1;rounded=0;strokeColor=#7F7F7F;strokeWidth=1.5;" target="n122" value="">
