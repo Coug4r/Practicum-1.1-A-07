@@ -1,4 +1,4 @@
-import utils.Validaciones.*
+import utils.Validaciones._
 
 @main def ejecutarPruebas: Unit =
   println("=== REGLAS DE LIMPIEZA Y VALIDACION ===")
