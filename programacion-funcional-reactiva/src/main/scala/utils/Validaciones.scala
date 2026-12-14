@@ -9,7 +9,18 @@ object Validaciones {
   private val patronFalse: Regex = ":\\s*False\\b".r
   private val patronApertura: Regex = "([{,\\[:]\\s*)'".r
   private val patronCierre: Regex = "'(\\s*[},\\]:])".r
+  // Función de orden superior: recibe cómo convertir el texto
+  private def convertirObligatorio[A](texto: String, nombre: String)(convertir: String => A): Either[String, A] =
+    limpiarTextoOpcional(texto)
+      .toRight(s"$nombre es obligatorio")
+      .flatMap { limpio =>
+        Try(convertir(limpio)).toEither.left.map(e => s"$nombre no es un numero valido: $limpio | Error: ${e.getMessage}")
+      }
 
+  def validarEnteroObligatorio(texto: String, nombre: String): Either[String, Int] =
+  convertirObligatorio(texto, nombre)(_.toInt)
+    .filterOrElse(_ > 0, s"$nombre debe ser positivo: ${texto.trim}")
+    
 //Funcion que limpia atributos enteros opcionales donde vacio o 0 equivalen a "Desconocido"
   def limpiarEnteroOpcional(textoEntrada: String, nombreAtributo: String): Either[String, Option[Long]] =
     val textoLimpio = textoEntrada.trim
@@ -106,7 +117,4 @@ object Validaciones {
     else if textoLimpio.startsWith("{") && textoLimpio.endsWith("}") then Right(s"[$textoLimpio]")
     else Left("El campo ratings no tiene una estructura JSON válida")
 }
-
-
-
 
