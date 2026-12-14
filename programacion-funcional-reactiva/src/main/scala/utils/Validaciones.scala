@@ -9,18 +9,6 @@ object Validaciones {
   private val patronFalse: Regex = ":\\s*False\\b".r
   private val patronApertura: Regex = "([{,\\[:]\\s*)'".r
   private val patronCierre: Regex = "'(\\s*[},\\]:])".r
-  // Función de orden superior: recibe cómo convertir el texto
-  private def convertirObligatorio[A](texto: String, nombre: String)(convertir: String => A): Either[String, A] =
-    limpiarTextoOpcional(texto)
-      .toRight(s"$nombre es obligatorio")
-      .flatMap { limpio =>
-        Try(convertir(limpio)).toEither.left.map(e => s"$nombre no es un numero valido: $limpio | Error: ${e.getMessage}")
-      }
-
-  def validarEnteroObligatorio(texto: String, nombre: String): Either[String, Int] =
-  convertirObligatorio(texto, nombre)(_.toInt)
-    .filterOrElse(_ > 0, s"$nombre debe ser positivo: ${texto.trim}")
-    
 //Funcion que limpia atributos enteros opcionales donde vacio o 0 equivalen a "Desconocido"
   def limpiarEnteroOpcional(textoEntrada: String, nombreAtributo: String): Either[String, Option[Long]] =
     val textoLimpio = textoEntrada.trim
@@ -35,30 +23,26 @@ object Validaciones {
       }
     }
 
-//Funcion que limpia y valida un atributo entero obligatorio y positivo
+// Función de orden superior: recibe como parámetro la forma de convertir el texto
+  private def convertirObligatorio[A](textoEntrada: String, nombreAtributo: String, tipo: String)(convertir: String => A): Either[String, A] =
+    limpiarTextoOpcional(textoEntrada)
+      .toRight(s"$nombreAtributo es obligatorio")
+      .flatMap { limpio =>
+        Try(convertir(limpio)).toEither.left.map(e => s"$nombreAtributo no es un numero $tipo valido: $limpio | Error: ${e.getMessage}")
+      }
+
+// Limpia y valida un atributo entero obligatorio y positivo
   def validarEnteroObligatorio(textoEntrada: String, nombreAtributo: String): Either[String, Int] =
-    val textoLimpio = textoEntrada.trim
+    convertirObligatorio(textoEntrada, nombreAtributo, "entero")(_.toInt).flatMap { n =>
+      Either.cond(n > 0, n, s"$nombreAtributo debe ser positivo: $n")
+    }
 
-    if textoLimpio.isEmpty then Left(s"$nombreAtributo es obligatorio")
-    else
-      Try(textoLimpio.toInt) match {
-        case Failure(e) => Left(s"$nombreAtributo no es un numero entero valido: $textoLimpio | Error: ${e.getMessage}")
-        case Success(n) if n <= 0 => Left(s"$nombreAtributo debe ser positivo: $n")
-        case Success(n) => Right(n)
-      }
-
-//Funcion que limpia espacios de relleno y valida un atributo decimal obligatorio, finito y no negativo
+// Limpia y valida un atributo decimal obligatorio, finito y no negativo
   def validarDecimalObligatorio(textoEntrada: String, nombreAtributo: String): Either[String, Double] =
-    val textoLimpio = textoEntrada.trim
+    convertirObligatorio(textoEntrada, nombreAtributo, "decimal")(_.toDouble)
+      .filterOrElse(_.isFinite, s"$nombreAtributo debe ser un numero finito: ${textoEntrada.trim}")
+      .flatMap(n => Either.cond(n >= 0.0, n, s"$nombreAtributo no puede ser negativo: $n"))
 
-    if textoLimpio.isEmpty then Left(s"$nombreAtributo es obligatorio")
-    else
-      Try(textoLimpio.toDouble) match {
-        case Failure(e) => Left(s"$nombreAtributo no es un numero decimal valido: $textoLimpio | Error: ${e.getMessage}")
-        case Success(n) if !n.isFinite => Left(s"$nombreAtributo debe ser un numero finito: $n")
-        case Success(n) if n < 0.0 => Left(s"$nombreAtributo no puede ser negativo: $n")
-        case Success(n) => Right(n)
-      }
 //Limpia espacios de relleno y modela campos de texto vacíos como ausencia explícita
   def limpiarTextoOpcional(textoEntrada: String): Option[String] =
     val textoLimpio = textoEntrada.trim
