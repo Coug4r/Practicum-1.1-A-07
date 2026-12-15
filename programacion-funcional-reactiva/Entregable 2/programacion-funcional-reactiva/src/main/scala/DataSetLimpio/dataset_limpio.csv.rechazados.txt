@@ -1,0 +1,230 @@
+linea 53 | id duplicado: 102051
+linea 73 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 85 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 88 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 113 | id duplicado: 103851
+linea 120 | id duplicado: 104041
+linea 126 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 141 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 152 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 173 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 197 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 200 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 211 | id duplicado: 106222
+linea 223 | id duplicado: 106495
+linea 232 | id duplicado: 106739
+linea 286 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 287 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 293 | id duplicado: 108476
+linea 303 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 10
+linea 304 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 19
+linea 322 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 334 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 10
+linea 335 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 19
+linea 359 | id duplicado: 110372
+linea 367 | id duplicado: 110457
+linea 379 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 10
+linea 380 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 19
+linea 382 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 419 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 427 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 439 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 441 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 460 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 461 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 477 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 37
+linea 483 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 31
+linea 485 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 496 | id duplicado: 115162
+linea 544 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 31
+linea 547 | id duplicado: 117316
+linea 564 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 10
+linea 565 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 19
+linea 576 | id duplicado: 118236
+linea 583 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 585 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 596 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 599 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 639 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 651 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 662 | id duplicado: 122619
+linea 711 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 10
+linea 712 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 1
+linea 713 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 19
+linea 717 | id duplicado: 124527
+linea 720 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 734 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 745 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 781 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 835 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 839 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 853 | id duplicado: 127642
+linea 897 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 935 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 936 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 946 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 973 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 10
+linea 974 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 19
+linea 976 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 32
+linea 989 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 997 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1000 | id duplicado: 132561
+linea 1018 | id duplicado: 133255
+linea 1024 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1051 | id duplicado: 134409
+linea 1065 | id duplicado: 135097
+linea 1079 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1080 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1088 | id duplicado: 135713
+linea 1103 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1131 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 10
+linea 1132 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 1
+linea 1133 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 1
+linea 1134 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 19
+linea 1170 | id duplicado: 138022
+linea 1172 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1173 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1180 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1189 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1195 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1207 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1214 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1223 | id duplicado: 139777
+linea 1229 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1232 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1233 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1234 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1265 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1298 | id duplicado: 141976
+linea 1299 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1316 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1328 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1341 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 1346 | id duplicado: 143355
+linea 1370 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1388 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1390 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1393 | id duplicado: 144942
+linea 1411 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1414 | id duplicado: 146198
+linea 1440 | id duplicado: 147360
+linea 1458 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1524 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 1527 | id duplicado: 150054
+linea 1537 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 1544 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1552 | id duplicado: 151687
+linea 1559 | id duplicado: 151911
+linea 1565 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 31
+linea 1578 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1590 | id duplicado: 153266
+linea 1596 | id duplicado: 153444
+linea 1611 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1646 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1654 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1655 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1764 | id duplicado: 159109
+linea 1778 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1793 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1801 | id duplicado: 159849
+linea 1802 | id duplicado: 159849
+linea 1803 | id duplicado: 159849
+linea 1804 | id duplicado: 159849
+linea 1805 | id duplicado: 159849
+linea 1806 | id duplicado: 159849
+linea 1807 | id duplicado: 159849
+linea 1808 | id duplicado: 159849
+linea 1809 | id duplicado: 159849
+linea 1810 | id duplicado: 159849
+linea 1811 | id duplicado: 159849
+linea 1817 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1828 | id duplicado: 160297
+linea 1838 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1843 | id duplicado: 161024
+linea 1857 | id duplicado: 161482
+linea 1894 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1916 | id duplicado: 163312
+linea 1919 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1933 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 1946 | id duplicado: 164443
+linea 1949 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 1954 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 1980 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 10
+linea 1981 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 19
+linea 1990 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2011 | id duplicado: 166888
+linea 2031 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2032 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2052 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2054 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2057 | id duplicado: 168228
+linea 2068 | id duplicado: 168538
+linea 2069 | id duplicado: 168538
+linea 2070 | id duplicado: 168538
+linea 2071 | id duplicado: 168538
+linea 2072 | id duplicado: 168538
+linea 2073 | id duplicado: 168538
+linea 2074 | id duplicado: 168538
+linea 2080 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2096 | id duplicado: 169068
+linea 2107 | id duplicado: 169634
+linea 2121 | id duplicado: 169798
+linea 2134 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2150 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2169 | id duplicado: 171587
+linea 2181 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2197 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2220 | id duplicado: 172767
+linea 2233 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2246 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2261 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2284 | id duplicado: 174751
+linea 2289 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2300 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2301 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2307 | id duplicado: 176037
+linea 2321 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2343 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2412 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2422 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 2494 | id duplicado: 1998
+linea 2547 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2554 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2573 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2597 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2598 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2631 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 32
+linea 2691 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 2713 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2723 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 2795 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2799 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2823 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2837 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2842 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 2843 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 2851 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 2883 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2962 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2969 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 2974 | id duplicado: 26199
+linea 3019 | id duplicado: 26314
+linea 3030 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 3049 | id duplicado: 26379
+linea 3052 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 3092 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 30
+linea 3102 | id duplicado: 26550
+linea 3128 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 3162 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 3166 | id duplicado: 26703
+linea 3174 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 3175 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 3193 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 3203 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 32
+linea 3210 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 3351 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 3379 | id duplicado: 27548
+linea 3412 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 3447 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 29
+linea 3483 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 10
+linea 3484 | Registro desalineado: se esperaban 28 columnas, pero se encontraron 19
