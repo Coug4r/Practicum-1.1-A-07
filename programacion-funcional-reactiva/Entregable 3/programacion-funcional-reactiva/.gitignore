@@ -1,0 +1,8 @@
+# Archivos de compilación y del editor
+.scala-build/
+.bsp/
+.metals/
+
+# El dataset pesa unos 450 MB y GitHub no acepta archivos de más de 100 MB.
+# Se guarda solo en la computadora local (ver README).
+pi_movies_complete.csv
